@@ -1,10 +1,10 @@
 <div align="center">
 
-# Reverbyyy
+<h1>Reverbyyy</h1>
 
-**Backend engineer — Python · async systems · networking · applied ML**
+<p><b>Backend engineer — Python · async systems · networking · applied ML</b></p>
 
-Building fast, resilient infrastructure, one clean abstraction at a time.
+<p>Building fast, resilient infrastructure, one clean abstraction at a time.</p>
 
 </div>
 
