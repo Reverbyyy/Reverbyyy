@@ -1,83 +1,104 @@
-<h1 align="center">Hi, I'm Reverbyyy 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Builder · Backend Engineer · Open Source Contributor</b><br>
-  Crafting reliable, scalable systems — one line of code at a time.
-</p>
+# Reverbyyy
 
----
+**Backend engineer building fast, resilient infrastructure.**
+Python · async systems · networking · applied ML.
 
-<p align="center">
-  <a href="https://github.com/Reverbyyy?tab=repositories&q=&type=&language=python&sort="><img src="https://img.shields.io/github/languages/top/Reverbyyy/api-gateway?color=blue&label=Top%20Language&style=for-the-badge" /></a>
-  <a href="https://github.com/Reverbyyy?tab=repositories"><img src="https://img.shields.io/github/repo-size/Reverbyyy/api-gateway?color=green&label=Repo%20Size&style=for-the-badge" /></a>
-  <a href="https://github.com/Reverbyyy/api-gateway"><img src="https://img.shields.io/github/stars/Reverbyyy/api-gateway?color=yellow&label=Stars&style=for-the-badge" /></a>
-</p>
+<a href="https://github.com/Reverbyyy?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-View%20all-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Reverbyyy/api-gateway"><img alt="api-gateway" src="https://img.shields.io/badge/⭐%20Featured-api--gateway-2ea043?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
 
 ---
 
-## 🚀 Projects
+## About
 
-### [api-gateway](https://github.com/Reverbyyy/api-gateway) ⭐ Featured
-> Async HTTP reverse proxy / API gateway with load balancing, response caching, JWT authentication, and rate limiting.
+I build backend services that stay fast under load — reverse proxies, API gateways,
+async pipelines, and the occasional reinforcement-learning agent. I care about clean
+interfaces, measurable performance, and systems you can actually operate.
 
-- ⚖️ Round-robin, least-connections & random load balancing
-- 🗄️ In-memory TTL cache with LRU eviction
-- 🔐 JWT authentication with exempt paths
-- 🚦 Per-client token bucket rate limiting
-- 🐳 Docker & Docker Compose ready
-- 🧪 17 tests passing, CI on Python 3.9–3.13
-
-<p align="center">
-  <a href="https://github.com/Reverbyyy/api-gateway"><img src="https://img.shields.io/badge/View%20on%20GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+```python
+class Reverbyyy:
+    focus    = ["async services", "networking", "applied ML"]
+    stack    = ["Python", "aiohttp", "Docker", "GitHub Actions"]
+    building = "reliable infrastructure, one clean abstraction at a time"
+```
 
 ---
 
-### [ClashAI](https://github.com/Reverbyyy/ClashAI)
-> An AI deep learning model that learns how to play Clash Royale — starts from imitation learning on professional replays and improves with self-play reinforcement learning.
+## Featured Projects
 
-- 🤖 Trains a Clash Royale agent (X-Bow / icebow control deck)
-- 📊 Observation contract, imitation dataset, PPO trainer, and evaluation pipeline
-- 🎮 Built on RoyaleSim / RoyaleGym simulator
-- 🐍 Python
+### ⚡ api-gateway — async reverse proxy / API gateway
+A production-minded gateway in front of any HTTP backend: load balancing, response
+caching, JWT auth, and per-client rate limiting — all non-blocking.
 
-<p align="center">
-  <a href="https://github.com/Reverbyyy/ClashAI"><img src="https://img.shields.io/badge/View%20on%20GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+| | |
+|---|---|
+| **Balancing** | round-robin · least-connections · random |
+| **Caching** | in-memory TTL cache with LRU eviction |
+| **Security** | JWT bearer auth with configurable exempt paths |
+| **Throttling** | per-client token-bucket rate limiting |
+| **Quality** | 17 tests · CI on Python 3.9–3.13 · Docker-ready |
 
----
+<a href="https://github.com/Reverbyyy/api-gateway"><img alt="api-gateway repo" src="https://img.shields.io/badge/Explore%20api--gateway-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-## 🛠️ Tech Stack
+### 🤖 ClashAI — reinforcement-learning agent for Clash Royale
+An agent trained to play the X-Bow control deck: imitation learning from pro replays,
+then self-play reinforcement learning in a fast simulator.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/aiohttp-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyJWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Reinforcement%20Learning-FF6B6B?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+| | |
+|---|---|
+| **Approach** | imitation learning → PPO self-play |
+| **Pipeline** | observation contract · dataset · trainer · evaluation |
+| **Simulator** | RoyaleSim / RoyaleGym |
+| **Language** | Python |
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Reverbyyy&show_icons=true&theme=tokyonight&hide_border=true" alt="Reverbyyy's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reverbyyy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+<a href="https://github.com/Reverbyyy/ClashAI"><img alt="ClashAI repo" src="https://img.shields.io/badge/Explore%20ClashAI-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 ---
 
-## 🤝 Let's Connect
+## Tech I work with
 
-<p align="center">
-  <a href="https://github.com/Reverbyyy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?style=flat-square&logo=aiohttp&logoColor=white)
+![asyncio](https://img.shields.io/badge/asyncio-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![PyJWT](https://img.shields.io/badge/PyJWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![ruff](https://img.shields.io/badge/ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.</i>
-</p>
+## GitHub in numbers
+
+<div align="center">
+
+<img height="165" alt="Reverbyyy GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Reverbyyy&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
+<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reverbyyy&layout=compact&hide_border=true&theme=tokyonight" />
+
+</div>
+
+<div align="center">
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Reverbyyy&hide_border=true&theme=tokyonight" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Let's build something reliable.**
+
+<a href="https://github.com/Reverbyyy"><img alt="Follow on GitHub" src="https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<sub>Thanks for stopping by — explore the repos and star what's useful. ⭐</sub>
+
+</div>
